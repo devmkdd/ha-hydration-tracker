@@ -1,3 +1,5 @@
+**This repo is a fork of [pipp086/ha-hydration-tracker](https://github.com/pipp086/ha-hydration-tracker). Credits to [pipp086](https://github.com/pipp086] original work! So please use their original integration within Home Assistant!**
+
 # Hydration Tracker (Trinkerinnerung) für Home Assistant
 
 Trinkerinnerungen per Push aufs Handy, Trinkprotokoll pro Person und eine fertige Dashboard-Karte. Alles läuft in einer Integration, ohne Helfer, Skripte oder Automationen.
