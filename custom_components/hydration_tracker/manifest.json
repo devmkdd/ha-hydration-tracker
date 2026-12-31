@@ -13,10 +13,10 @@
     "frontend",
     "http"
   ],
-  "documentation": "https://github.com/pipp086/ha-hydration-tracker",
+  "documentation": "https://github.com/devmkdd/ha-hydration-tracker",
   "integration_type": "service",
   "iot_class": "calculated",
-  "issue_tracker": "https://github.com/pipp086/ha-hydration-tracker/issues",
+  "issue_tracker": "https://github.com/devmkdd/ha-hydration-tracker/issues",
   "requirements": [],
-  "version": "1.1.1"
+  "version": "1.1.1+devmkdd.1"
 }
